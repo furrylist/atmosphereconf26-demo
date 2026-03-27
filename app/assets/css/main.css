@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html,
+body {
+  font-family: "Figtree Variable", sans-serif;
+}
+
+aside {
+  width: 230px;
+  @apply py-6 px-4 flex flex-col gap-2;
+}
+
+.link {
+  @apply underline text-blue-500;
+}
